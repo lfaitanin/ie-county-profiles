@@ -205,14 +205,14 @@ function CountyDetail({ c, onClose }: { c: County; onClose: () => void }) {
         {/* Links */}
         <div className="px-6 pb-6 flex flex-wrap gap-2">
           <a
-            href={`https://ie-crime-map.vercel.app?county=${encodeURIComponent(c.name)}&year=2024`}
+            href={`https://crime.irishventures.ie?county=${encodeURIComponent(c.name)}&year=2024`}
             target="_blank" rel="noopener noreferrer"
             className="text-xs bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700 transition-colors"
           >
             🚔 Crime map →
           </a>
           <a
-            href="https://ie-rent-tracker.vercel.app"
+            href="https://rent.irishventures.ie"
             target="_blank" rel="noopener noreferrer"
             className="text-xs bg-green-600 text-white px-3 py-2 rounded-lg hover:bg-green-700 transition-colors"
           >
