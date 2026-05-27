@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ireland County Profiles — Rent, Earnings, Crime & Population Data</title>
+    <meta name="description" content="Compare all 26 Irish counties by rent, median earnings, crime rate and population density. Official CSO and RTB data. Find the best county to live in Ireland." />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content="https://ie-county-profiles.vercel.app/" />
+    <meta property="og:title"       content="Ireland County Profiles — Rent, Earnings & Crime by County" />
+    <meta property="og:description" content="Compare all 26 Irish counties: rent prices, median earnings, crime rates and population. Official CSO & RTB data." />
+    <meta property="og:image"       content="https://ie-county-profiles.vercel.app/og.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="Ireland County Profiles — Compare All 26 Counties" />
+    <meta name="twitter:description" content="Rent, earnings, crime & density for every Irish county. Official data, updated 2024–2025." />
+    <meta name="twitter:image"       content="https://ie-county-profiles.vercel.app/og.png" />
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Ireland County Profiles",
+      "url": "https://ie-county-profiles.vercel.app",
+      "description": "Compare all 26 Irish counties by rent, median earnings, crime rate and population density using official CSO and RTB data.",
+      "applicationCategory": "DataVisualization",
+      "operatingSystem": "Web"
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
